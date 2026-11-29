@@ -1,8 +1,10 @@
-# Готовый результат
+# Completed product requirements
 
-- [x] Русскоязычный продукт объясняет кому предназначен: человеку, уже получившему одобрение ВНЖ и готовящемуся к очной процедуре TIE. Показывает разницу между решением, визитом на отпечатки и пластиковой картой, а также ограничения для других ситуаций.
-- [x] Навигация по этапам работает: переход на официальный портал записи; чек-лист EX-17 и 790-012 с официальными источниками и необходимостью сверки документов по конкретному случаю; отмеченные пункты сохраняются локально и могут быть сброшены.
-- [x] При отсутствии записи есть ручной журнал проверок, локальное удаление, нейтральный копируемый испанский шаблон для обращения и ссылка на официальные контакты; журнал не претендует на юридическое доказательство соблюдения сроков.
-- [x] Страница прямо предупреждает, что сервис не находит и не бронирует слоты, не рассчитывает юридические сроки, не даёт индивидуальной юридической консультации и не гарантирует запись или результат. При сложном случае — обратиться в ведомство/к специалисту.
-- [x] Сервис не запрашивает паспорт, NIE, номера дел, адреса, пароли, SMS-коды и сканы; чек-лист и журнал хранятся только в браузере, и пользователь может их удалить.
-- [x] Информация и ссылки датированы 18.11.2026 и отсылают к официальным источникам; есть мобильная и печатная версии.
+- [x] Russian-language guide explains its audience: people who have received residence approval and are preparing for the in-person TIE procedure. It distinguishes the approval, fingerprint appointment and physical card, and explains limitations for other cases.
+- [x] Step navigation includes the official appointment portal, an EX-17 and 790-012 checklist with official sources and case-specific verification guidance. Checklist selections are saved locally and can be reset.
+- [x] When appointments are unavailable, users can keep a manual journal, delete local entries, copy a neutral Spanish message and access official contacts. The journal is not legal proof of compliance with deadlines.
+- [x] The site states that it does not search for or book slots, calculate legal deadlines, provide individual legal advice or guarantee appointments or outcomes. Complex cases should be referred to the authorities or a qualified professional.
+- [x] No passport, NIE, case number, address, password, SMS code or scan is requested. Checklist and journal data are stored only in the browser and can be removed.
+- [x] Information and official references are dated 18 November 2026 in the product. Mobile and print layouts are provided.
+
+Completion reflects the project's existing checklist and the maintainer's reported functional testing. See [deployment and release checks](docs/DEPLOYMENT.md) for separate operational and repository verification.
