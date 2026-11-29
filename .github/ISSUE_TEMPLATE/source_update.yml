@@ -1,0 +1,16 @@
+name: Official source update
+description: Report outdated guidance or a broken official reference
+title: "[Source]: "
+body:
+  - type: textarea
+    id: reference
+    attributes:
+      label: Affected section and official source URL
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What changed and when did you verify it?
+    validations:
+      required: true
