@@ -17,7 +17,7 @@
 
 **Project status:** version 1.0.0. The maintainer reports that the application has been deployed to production, functional testing has been completed and no outstanding functional defects have been identified in the tested workflows. Repository CI and security checks are separate from that report.
 
-[Official appointment portal](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Changelog](CHANGELOG.md) · [Report an issue](https://github.com/alejoas1981/tierecording/issues/new/choose) · [Security](SECURITY.md)
+[Official appointment portal](https://icp.administracionelectronica.gob.es/icpplus/index.html) · [Changelog](CHANGELOG.md) · [Releases](https://github.com/alejoas1981/tierecording/releases) · [v1.0.0 release notes](docs/RELEASE_NOTES_1.0.0.md) · [Report an issue](https://github.com/alejoas1981/tierecording/issues/new/choose) · [Security](SECURITY.md)
 
 ## Features
 
