@@ -1,6 +1,6 @@
 # Deployment and release checks
 
-The maintainer reports an existing production deployment and completed functional testing for the tested workflows. This repository does not specify the live URL, exact deployed commit or hosting configuration.
+The maintainer reports an existing production deployment and completed functional testing for the tested workflows. The maintainer confirms the live URL: https://tierecording.onrender.com/. The exact deployed commit and hosting configuration have not been independently verified.
 
 - Use a clean checkout, Node.js 22 and pnpm 10.18.0.
 - Run frozen-lockfile installation, TypeScript checks, tests, production build and dependency audit.
@@ -8,8 +8,8 @@ The maintainer reports an existing production deployment and completed functiona
 - Review generated assets for development-only debugging files and unused scaffolding.
 - Use HTTPS, appropriate security headers and a restricted production environment.
 - Keep optional GA disabled unless consent and privacy requirements are addressed.
-- Confirm the public URL and operator details before adding canonical URL, social preview URL, sitemap or deployment-specific privacy notice.
-- Capture authentic, redacted desktop and mobile screenshots before including them in the README.
+- Use the confirmed live URL for canonical and social metadata and sitemap. Confirm operator details before publishing a deployment-specific legal privacy notice.
+- Desktop and mobile screenshots were generated from a clean application build in the documentation workflow. Review the artifact before embedding or reusing the images.
 - Verify official references periodically and update the recorded source-review date only after actual checks.
 - Set the repository homepage and topics in GitHub settings.
 - Verify the exact deployed version and commit before publishing a GitHub Release. Do not redeploy the application solely to update repository documentation.
