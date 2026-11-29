@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/TypeScript-5.9-3178c6" alt="TypeScript 5.9">
   <a href="https://github.com/alejoas1981/tierecording/actions/workflows/ci.yml"><img src="https://github.com/alejoas1981/tierecording/actions/workflows/ci.yml/badge.svg?branch=main" alt="Repository CI"></a>
 </p>
+<p align="center"><a href="https://tierecording.onrender.com/"><strong>Visit the live website ↗</strong></a></p>
 
 **TIE calmly** (Russian product name: «TIE спокойно») helps Russian-speaking residents of Spain prepare for their in-person TIE appointment after receiving a favorable residence decision. It brings practical next steps, official resources and a personal preparation checklist into one place.
 
@@ -35,6 +36,8 @@ The guide does **not** search for available slots, monitor or book appointments,
 
 ## Quick start for users
 
+Open the [live application](https://tierecording.onrender.com/) in your browser. No installation or registration is required for the guide.
+
 1. Read the guide and identify the procedure that applies to your case.
 2. Open the official appointment portal and select the appropriate province and procedure.
 3. Review the document checklist and confirm the exact requirements with the relevant authority.
@@ -55,6 +58,10 @@ The application records 18 November 2026 as its last source review date. The lin
 - [Police office locator](https://sede.policia.gob.es/portalCiudadano/_es/dependencias_localizador.php)
 
 Requirements may change and differ by procedure. Always check the relevant official source.
+
+## Product screenshots
+
+Desktop and mobile previews are generated from the actual application build by the [documentation screenshots workflow](https://github.com/alejoas1981/tierecording/actions/workflows/docs-preview.yml). See the `documentation-screenshots` artifact in the [successful capture run](https://github.com/alejoas1981/tierecording/actions/runs/46315023423).
 
 ## Technology
 

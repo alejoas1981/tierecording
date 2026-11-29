@@ -2,6 +2,8 @@
 
 An independent Russian-language guide to preparing for an in-person TIE appointment in Spain.
 
+[Live application](https://tierecording.onrender.com/)
+
 ## Highlights
 
 - Step-by-step appointment preparation and links to official resources.

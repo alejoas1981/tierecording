@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /__alekseysavchenko__/
+Sitemap: https://tierecording.onrender.com/sitemap.xml
