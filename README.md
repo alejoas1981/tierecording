@@ -61,7 +61,13 @@ Requirements may change and differ by procedure. Always check the relevant offic
 
 ## Product screenshots
 
-Desktop and mobile previews are generated from the actual application build by the [documentation screenshots workflow](https://github.com/alejoas1981/tierecording/actions/workflows/docs-preview.yml). See the `documentation-screenshots` artifact in the [successful capture run](https://github.com/alejoas1981/tierecording/actions/runs/46315023423).
+Desktop and mobile previews are generated from the actual application build, with analytics disabled. The [documentation screenshots workflow](https://github.com/alejoas1981/tierecording/actions/workflows/docs-preview.yml) provides the original captures.
+
+[Desktop preview](docs/screenshots/desktop.png) · [Mobile preview](docs/screenshots/mobile.png)
+
+![Desktop view of the TIE appointment preparation guide](docs/screenshots/desktop.png)
+
+<img src="docs/screenshots/mobile.png" alt="Mobile view of the TIE guide" width="320">
 
 ## Technology
 

@@ -12,7 +12,7 @@ Set the website field to the URL above.
 
 ## GitHub Release
 
-Tag: v1.0.0. Title: TIE calmly v1.0.0. Use [release notes](RELEASE_NOTES_1.0.0.md). Select the intended verified repository commit; the exact deployed commit is not independently established.
+Tag: v1.0.0. Title: TIE calmly v1.0.0. Use [release notes](RELEASE_NOTES_1.0.0.md). The release workflow publishes the verified main-branch snapshot once, after tests, audit and build succeed. The exact deployed commit is not independently established.
 
 ## Screenshots
 

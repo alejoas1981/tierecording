@@ -22,4 +22,4 @@ See the [README](../README.md) for Node.js, pnpm and Docker instructions. The ap
 
 MIT. Created by Aleksey Savchenko.
 
-These are prepared release notes, not a published GitHub Release. Confirm the deployed version and commit before selecting a release tag.
+This release identifies a verified repository snapshot of version 1.0.0. It is not a claim that the exact same commit is deployed on the live service.
